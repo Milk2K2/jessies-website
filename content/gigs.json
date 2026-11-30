@@ -1,6 +1,13 @@
 {
-  "_help": "Starting gigs. act is 'solo' or 'band'. date is YYYY-MM-DD. Past gigs hide themselves. ticketUrl is optional and must start with https://. Once Jessie saves gigs from the stage page, hers take over from this file.",
+  "_help": "Starting gigs. act is 'solo' or 'band': solo gigs show on the home page, band gigs on the band page. date is YYYY-MM-DD. Past gigs hide themselves. ticketUrl is optional and must start with https://. Once Jessie saves gigs from the stage page, hers take over from this file.",
   "gigs": [
-    { "date": "2026-11-27", "time": "20:00", "act": "band", "venue": "The Half Moon", "town": "Putney, London", "ticketUrl": "https://tickets.halfmoon.co.uk/events/2026-11-27-new-moon-rising-half-moon-putney" }
+    {
+      "date": "2026-11-27",
+      "time": "20:00",
+      "act": "band",
+      "venue": "The Half Moon",
+      "town": "Putney, London",
+      "ticketUrl": "https://tickets.halfmoon.co.uk/events/2026-11-27-new-moon-rising-half-moon-putney"
+    }
   ]
 }

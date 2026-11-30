@@ -35,7 +35,7 @@ async function gigs() {
       return `<div class="gig">
         <div class="gig-date"><strong>${d.getDate()}</strong><span>${MON[d.getMonth()]}</span><span>${DAY[d.getDay()]}</span></div>
         <div class="gig-info"><span class="gig-venue">${esc(g.venue)}</span><span class="gig-meta">${meta}</span></div>${btn}</div>`;
-    }).join("") : `<p class="empty">No dates announced right now. Join the mailing list to hear first.</p>`;
+    }).join("") : (el.dataset.gigs === "solo" ? `<p class="empty">No solo gigs booked right now. <a href="${root}band/#gigs">See the band gigs</a> or join the mailing list to hear first.</p>` : el.dataset.gigs === "band" ? `<p class="empty">No band gigs booked right now. Join the mailing list to hear first.</p>` : `<p class="empty">No dates announced right now. Join the mailing list to hear first.</p>`);
   });
 
   nexts.forEach(next => {

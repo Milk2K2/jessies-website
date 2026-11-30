@@ -498,3 +498,13 @@ h2{font-size:clamp(44px,6.2vw,80px);line-height:1.12;padding-top:.08em}
 .hm-photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius)}
 .clips{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 0 10px;margin-top:6px;-webkit-overflow-scrolling:touch}
 .clips video{flex:0 0 clamp(200px,24vw,270px);aspect-ratio:9/16;width:clamp(200px,24vw,270px);height:auto;object-fit:cover;background:var(--ink-2);border-radius:var(--radius);scroll-snap-align:start}
+
+/* v17: red glow around photos */
+:root{--glow-red:0 0 0 1px rgba(208,32,26,.35),0 0 28px rgba(208,32,26,.45),0 0 70px rgba(208,32,26,.22)}
+.hero-media img,.photo,.strip img,.hm-photos img,.clips video{box-shadow:var(--glow-red)}
+.photo-box{overflow:visible}
+.strip a{overflow:visible}
+.strip a img{transition:transform .3s,box-shadow .3s}
+.strip a:hover img{box-shadow:0 0 0 1px rgba(208,32,26,.5),0 0 34px rgba(208,32,26,.6),0 0 90px rgba(208,32,26,.3)}
+@media (max-width:900px){.hero-media img{box-shadow:var(--glow-red);width:100%}}
+.on-violet .hero-media img,.on-violet .photo{box-shadow:0 0 0 1px rgba(208,32,26,.3),0 0 24px rgba(208,32,26,.35)}
