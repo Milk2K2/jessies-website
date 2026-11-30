@@ -41,6 +41,13 @@
     Cache-Control = "public, max-age=0, must-revalidate"
 
 # Short link for the QR code on stage
+# Send the old Netlify address to the real domain so Google only sees one copy of the site
+[[redirects]]
+  from = "https://jessieswebsite.netlify.app/*"
+  to = "https://jessiejames.co.uk/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/r"
   to = "/request/"
