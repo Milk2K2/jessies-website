@@ -99,6 +99,7 @@ document.addEventListener("load", e => { if (e.target.matches?.("img[data-art]")
 document.addEventListener("error", e => {
   const t = e.target;
   if (t.matches?.("img[data-art]")) t.remove();
+  if (t.closest?.(".reel") && t.tagName === "IMG") t.remove();
   if (t.matches?.("img[data-optional-img]")) dropMissing(t);
 }, true);
 
@@ -190,6 +191,19 @@ async function merch() {
   const note = document.querySelector("[data-merch-note]");
   if (d.note) { note.textContent = d.note; note.hidden = false; }
 }
+
+/* ---------- YouTube: the player only loads when someone presses play ---------- */
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-yt]");
+  if (!b) return;
+  const f = document.createElement("iframe");
+  f.className = "reel-frame";
+  f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`;
+  f.title = b.dataset.title || "Video";
+  f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+  f.allowFullscreen = true;
+  b.replaceWith(f);
+});
 
 /* ---------- small things ---------- */
 $$("[data-tip]").forEach(a => { if (/^https:\/\//.test(TIP_URL || "")) { a.href = TIP_URL; a.hidden = false; } });
