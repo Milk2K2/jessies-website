@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/league-gothic-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/la-belle-aurore-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=23">
+<link rel="stylesheet" href="assets/css/style.css?v=24">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jessie James","jobTitle":"Singer-songwriter","url":"https://jessiejames.co.uk/","homeLocation":{"@type":"City","name":"Stoke-on-Trent"},"memberOf":{"@type":"MusicGroup","name":"Jessie & The Revolvers","url":"https://jessiejames.co.uk/band/"},"sameAs":["https://open.spotify.com/artist/59uv0WRVPtHEDUnuRjHcPp","https://www.instagram.com/jessieandtherevolvers/","https://www.facebook.com/profile.php?id=61571918052116","https://www.youtube.com/@JessieJamesacoustic"],"subjectOf":{"@type":"VideoObject","name":"Jessie James showreel","description":"Jessie James playing songs from her solo sets.","thumbnailUrl":"https://i.ytimg.com/vi/kZqm5fGBFXU/hqdefault.jpg","uploadDate":"2026-01-01T12:00:00+00:00","embedUrl":"https://www.youtube.com/embed/kZqm5fGBFXU","contentUrl":"https://www.youtube.com/watch?v=kZqm5fGBFXU"}}</script>
 </head>
 <body>
@@ -122,16 +122,19 @@
         </form>
         <p class="small muted">Prefer email? <a data-email href="mailto:jessieandtherevolvers@gmail.com">jessieandtherevolvers@gmail.com</a></p>
       </div>
-      <div class="card card-top on-violet">
-        <h2>Hear about gigs first</h2>
-        <p>I'll email when there's a new song out or a gig coming up. That's all.</p>
-        <form class="inline-form" name="mailing-list" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
+      <div class="side-stack">
+        <div class="card on-violet">
+          <h2>Hear about gigs first</h2>
+          <p>I'll email when there's a new song out or a gig coming up. That's all.</p>
+          <form class="inline-form" name="mailing-list" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
           <input type="hidden" name="form-name" value="mailing-list">
           <p class="hp"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
           <label class="sr-only" for="ml-email">Email address</label>
           <input id="ml-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
           <button class="btn btn-primary" type="submit">Sign up</button>
         </form>
+        </div>
+        <img class="side-photo" style="object-position:50% 12%" src="assets/img/half-moon-board.jpg" alt="Jessie pointing at her band's name on the board outside the Half Moon in Putney" width="1000" height="1250" loading="lazy">
       </div>
     </div>
   </section>
@@ -154,6 +157,6 @@
     <span>Site by <a href="https://humancreation.co.uk">Human Creation</a></span>
   </div>
 </footer>
-<script type="module" src="assets/js/site.js?v=23"></script>
+<script type="module" src="assets/js/site.js?v=24"></script>
 </body>
 </html>
